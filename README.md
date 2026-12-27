@@ -11,6 +11,24 @@ A GPU-accelerated document extraction pipeline built on [NVIDIA nv-ingest](https
 
 This repo is a **starter / shell**. The architecture is generic. You bring the documents, you choose the system prompt, you decide what your domain-specific question framing looks like — the pipeline handles the heavy lifting of extraction, chunking, formatting, and benchmarking.
 
+<!-- current-status:start -->
+## Current status
+
+Last update applied: 2026-12-27.
+
+**Changed in this update**
+
+- Updated `.gitignore`.
+
+**Checked**
+
+- On macOS: 78 tests pass.
+
+**Not checked**
+
+- Live use needs NVIDIA nv-ingest containers. That part was not tested.
+<!-- current-status:end -->
+
 ## What this gives you
 
 - **One-command nv-ingest setup** via docker compose — no manual model downloads, no CUDA-version headaches
