@@ -24,3 +24,17 @@ benchmarks/results/
 
 # nv-ingest local model cache (if mounted)
 nv-ingest-cache/
+
+# Added by repo audit
+.env.*
+!.env.example
+!.env.*.example
+!.env.sample
+!.env.template
+*.pem
+*.key
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+.claude/settings.local.json
